@@ -18,8 +18,8 @@
         "qrcode.react": "^4.2.0",
         "react": "^19.2.7",
         "react-dom": "^19.2.7",
-        "react-router-dom": "^7.18.7",
         "react-router": "^7.18.7",
+        "react-router-dom": "^7.18.7",
         "tailwindcss": "^4.3.5"
     },
     "devDependencies": {
@@ -39,8 +39,8 @@
         "vite": "^6.4.6"
     },
     "allowScripts": {
-        "cypress@15.21.1": true,
-        "esbuild@0.25.2": true
+        "esbuild@0.25.2": true,
+        "cypress@15.21.2": true
     },
     "overrides": {
         "@typescript-eslint/typescript-estree": {
